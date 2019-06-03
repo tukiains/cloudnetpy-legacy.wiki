@@ -3,6 +3,7 @@
 These could be turned into issues at some point..
 
 - How to include site/instrument metadata, e.g. location, site name, latitude, longitude, (processing) institution, etc.
+- IWC error contains masked values that are not in IWC
 - LWC error needs to be verified.
 - LWP units need to be harmonized. The HATPRO and categorize file have g/m2 but lwc file and plots have kg/m2.
 - Drizzle product started but not ready.

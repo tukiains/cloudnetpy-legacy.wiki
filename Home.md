@@ -7,3 +7,4 @@ These could be turned into issues at some point..
 - Standard names missing from all files. Should add to metadata.
 - sigma_v calculation should be done in polar coordinates.
 - Liquid layer detection with Vaisala ceilometers in case of fog should be fixed. If the lowest value is very high (this sometimes happens in fog), the peak detection method does not work.
+- Molecular scattering detection is not implemented. It is important with Raman lidars.
